@@ -1,0 +1,50 @@
+{
+ "snapshot": "2026-11-30",
+ "listings": 7157,
+ "companies": 1253,
+ "by_source": {
+  "jobtech": 5469,
+  "html": 565,
+  "teamtailor": 561,
+  "ashby": 267,
+  "workday": 176,
+  "lever": 125,
+  "eightfold": 70,
+  "greenhouse": 43,
+  "deel": 33
+ },
+ "by_tier": {
+  "other": 3482,
+  "consultancy": 1206,
+  "mid": 871,
+  "public": 447,
+  "top": 446,
+  "scaleup": 374,
+  "recruiter": 331
+ },
+ "by_seniority": {
+  "mid": 3968,
+  "senior": 2576,
+  "junior": 508,
+  "graduate": 40,
+  "thesis": 35,
+  "intern": 30
+ },
+ "by_family": {
+  "other_eng": 1957,
+  "other": 1739,
+  "software": 666,
+  "it_ops": 634,
+  "pm_design": 523,
+  "platform": 444,
+  "ml_ai": 374,
+  "embedded": 200,
+  "security": 180,
+  "data": 129,
+  "fullstack": 90,
+  "qa": 83,
+  "backend": 67,
+  "frontend": 40,
+  "mobile": 31
+ }
+}
