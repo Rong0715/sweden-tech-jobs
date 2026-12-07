@@ -1,0 +1,89 @@
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:51:15Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/130964400117818054-software-engineering-manager-google-meet?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:28Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/115621568976954054-ai-sales-specialist-google-cloud-nordics?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:29Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/108032878234739398-field-sales-representative-enterprise-growth-google-cloud-english-swedish?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:30Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/86733690079453894-student-researcher-2027?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:31Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/132508376436220614-senior-sales-customer-engineer-workspace-gcp-nordics?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:32Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/106347537362756294-data-cloud-sales-specialist-google-cloud-nordics?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:33Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/129351926587237062-industry-manager-northern-europe-tech-fixedterm-contract?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:34Z"}
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/Visa/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:51:34Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/127734799459590854-data-cloud-sales-specialist-google-cloud-nordics?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:35Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/87461681398981318-ai-sales-specialist-google-cloud-nordics?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:36Z"}
+{"kind": "http_error", "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/115223150630707910-senior-software-engineer-google-meet-security?location=Stockholm,+Sweden", "status": 404, "ts": "2026-12-07T16:51:37Z"}
+{"kind": "robots_disallow", "url": "unknown", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:52:02Z"}
+{"kind": "robots_disallow", "url": "https://careers-zenimax.icims.com/jobs/3043/senior-gameplay-programmer/job", "rule": "Disallow: /", "ts": "2026-12-07T16:52:03Z"}
+{"kind": "http_error", "url": "https://emp.jobylon.com/jobs/254157-heart-aerospace-senior-embedded-software-engineer-battery-systems/", "status": 404, "ts": "2026-12-07T16:52:04Z"}
+{"kind": "robots_disallow", "url": "unknown", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:52:06Z"}
+{"kind": "http_error", "url": "https://careers.readly.com/jobs.rss", "status": 404, "ts": "2026-12-07T16:52:07Z"}
+{"kind": "gave_up", "url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:52:11Z"}
+{"kind": "http_error", "url": "https://api.lever.co/v0/postings/seb?mode=json", "status": 404, "ts": "2026-12-07T16:52:12Z"}
+{"kind": "gave_up", "url": "https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:52:20Z"}
+{"kind": "http_error", "url": "https://trygghansa.teamtailor.com/jobs.rss", "status": 404, "ts": "2026-12-07T16:52:21Z"}
+{"kind": "gave_up", "url": "https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:52:41Z"}
+{"kind": "gave_up", "url": "https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:52:48Z"}
+{"kind": "http_error", "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25872&siteid=5512", "status": 500, "ts": "2026-12-07T16:52:50Z"}
+{"kind": "http_error", "url": "https://wd3.myworkdaysite.com/wday/cxs/wd3/Magna/jobs", "status": 422, "ts": "2026-12-07T16:52:52Z"}
+{"kind": "robots_disallow", "url": "https://career.cevt.se/jobs.rss", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:52:55Z"}
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/HMGroup/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:52:57Z"}
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/InterIKEAGroup/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:52:57Z"}
+{"kind": "gave_up", "url": "https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/sandvik-jobs/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:53:01Z"}
+{"kind": "http_error", "url": "https://www.axfood.se/jobba-hos-oss/", "status": 404, "ts": "2026-12-07T16:53:03Z"}
+{"kind": "http_error", "url": "https://emp.jobylon.com/companies/1304/", "status": 404, "ts": "2026-12-07T16:53:04Z"}
+{"kind": "http_error", "url": "https://www.bonniernews.se/jobba-hos-oss", "status": 404, "ts": "2026-12-07T16:53:05Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Huskvarna/System-Tester---Pro-Robotic-R-D---Husqvarna-Group_R-18729", "error": "HTTP 429", "ts": "2026-12-07T16:53:11Z"}
+{"kind": "robots_disallow", "url": "https://career.thunderfulgames.com/jobs.rss", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:53:12Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Operativ-inkpare---Aerospace-Systems_REQ_45494", "error": "HTTP 429", "ts": "2026-12-07T16:53:14Z"}
+{"kind": "http_error", "url": "https://emp.jobylon.com/jobs/380378-remedy-entertainment-senior-gameplay-animator/%7B$%20url%20$%7D", "status": 404, "ts": "2026-12-07T16:53:15Z"}
+{"kind": "robots_disallow", "url": "https://raysearchlabs.workbuster.com/", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:53:16Z"}
+{"kind": "http_error", "url": "https://medical.sectra.com/about-sectra/careers/", "status": 404, "ts": "2026-12-07T16:53:17Z"}
+{"kind": "http_error", "url": "https://careers.eon.com/sverige/", "status": 403, "ts": "2026-12-07T16:53:21Z"}
+{"kind": "http_error", "url": "https://www.postnord.com/job-vacancies/", "status": 404, "ts": "2026-12-07T16:53:23Z"}
+{"kind": "http_error", "url": "https://www.visma.com/careers/open-positions/jobs.rss", "status": 404, "ts": "2026-12-07T16:53:26Z"}
+{"kind": "http_error", "url": "https://careers.tieto.com/sweden", "status": 404, "ts": "2026-12-07T16:53:34Z"}
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/AFRY/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:53:36Z"}
+{"kind": "http_error", "url": "https://www.alten.se/career/", "status": 403, "ts": "2026-12-07T16:53:41Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Stockholm/E-Commerce-Marketing-Lead--Europe-_R-18861", "error": "HTTP 429", "ts": "2026-12-07T16:53:46Z"}
+{"kind": "http_error", "url": "https://emp.jobylon.com/jobs/%20(company%20feed;%20slug%20pattern%20%3Cid%3E-etteplan-%3Ctitle%3E)", "status": 404, "ts": "2026-12-07T16:53:49Z"}
+{"kind": "gave_up", "url": "https://elekta.wd3.myworkdayjobs.com/wday/cxs/elekta/Elekta_Careers/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:53:50Z"}
+{"kind": "bad_rss", "url": "career.truesec.com", "ts": "2026-12-07T16:53:51Z"}
+{"kind": "http_error", "url": "https://tretton37.teamtailor.com/jobs.rss", "status": 404, "ts": "2026-12-07T16:53:54Z"}
+{"kind": "robots_disallow", "url": "https://api.smartrecruiters.com/v1/companies/Devoteam/postings", "rule": "Disallow: /", "ts": "2026-12-07T16:53:58Z"}
+{"kind": "robots_disallow", "url": "https://recruit.visma.com/External/OJCustomer3/AssignmentList.aspx?guidExtSoftware=194e0a26-3142-4c3b-970b-985327b3523f", "rule": "Disallow: /", "ts": "2026-12-07T16:54:03Z"}
+{"kind": "gave_up", "url": "https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:54:09Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Huskvarna/Perception-Test-Lead---Husqvarna-Robotics---Husqvarna-Group_R-18576", "error": "HTTP 429", "ts": "2026-12-07T16:54:21Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/job/Linkping---Brderna-Ugglas-Gata/Additive-Manufacturing-Material-Engineer_REQ_46937", "error": "HTTP 429", "ts": "2026-12-07T16:54:21Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Combitech_careers/job/Trollhttan---kersjvgen-8/Resultatenhetschef-inom-Berkning--Analys-och-Systemarbete--Trollhttan_REQ_48054-2", "error": "HTTP 429", "ts": "2026-12-07T16:54:22Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Site-Coordinator---HVDC-Service_R0124137", "error": "HTTP 429", "ts": "2026-12-07T16:54:55Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Huskvarna/Mechanical-Design-Engineers---Handheld-R-D---Husqvarna-Group_R-18595-1", "error": "HTTP 429", "ts": "2026-12-07T16:54:56Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Combitech_careers/job/Trollhttan---kersjvgen-8/Konsultenhetschef-inom-Systemarbete_REQ_48057", "error": "HTTP 429", "ts": "2026-12-07T16:55:01Z"}
+{"kind": "http_error", "url": "https://web103.reachmee.com/ext/I007/497/main?site=2&lang=SE", "status": 404, "ts": "2026-12-07T16:55:12Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Huskvarna/Automationsingenjr_R-18762", "error": "HTTP 429", "ts": "2026-12-07T16:55:30Z"}
+{"kind": "http_error", "url": "https://web103.reachmee.com/ext/I011/853/main?site=6&lang=SE", "status": 404, "ts": "2026-12-07T16:55:32Z"}
+{"kind": "http_error", "url": "https://www.lantmateriet.se/sv/om-lantmateriet/jobba-hos-oss/lediga-jobb/%7B%7BUrl%7D%7D", "status": 404, "ts": "2026-12-07T16:55:36Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/job/Linkping---Wallenbergs-gata-7/Onsite---Support-Development-Manager---Shape-the-Future-of-Saab-IT_REQ_47939", "error": "HTTP 429", "ts": "2026-12-07T16:55:49Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Combitech_careers/job/Trollhttan---kersjvgen-8/Konsultenhetschef-inom-berkning-och-analys_REQ_47639-2", "error": "HTTP 429", "ts": "2026-12-07T16:55:51Z"}
+{"kind": "http_error", "url": "https://jobs.lifesum.com/jobs.rss", "status": 404, "ts": "2026-12-07T16:55:53Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Operational-Purchaser_R0153465", "error": "HTTP 429", "ts": "2026-12-07T16:56:02Z"}
+{"kind": "robots_disallow", "url": "https://careers.finshark.io/jobs", "rule": "robots.txt unreachable", "ts": "2026-12-07T16:56:02Z"}
+{"kind": "gave_up", "url": "https://husqvarnagroup.wd3.myworkdayjobs.com/wday/cxs/husqvarnagroup/External_Career_Site/job/Huskvarna-Drottninggatan/Digital-Project-Manager_R-16136-1", "error": "HTTP 429", "ts": "2026-12-07T16:56:04Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/job/Solna---Solna-Strandvg-10/Cloud-Operations-Manager---Shape-the-future-of-Saab-IT_REQ_47961", "error": "HTTP 429", "ts": "2026-12-07T16:56:35Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Project-Manager_R0125156", "error": "HTTP 429", "ts": "2026-12-07T16:56:40Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/job/Solna---Solna-Strandvg-10/Automation-and-Engineering-Manager---Shape-the-future-of-Saab-IT_REQ_47982", "error": "HTTP 429", "ts": "2026-12-07T16:57:18Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Cyber-Security-Engineer_R0131726", "error": "HTTP 429", "ts": "2026-12-07T16:57:23Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Components-sker-nya-medarbetare-_R0150109-1", "error": "HTTP 429", "ts": "2026-12-07T16:57:53Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Landskrona-Skane-County-Sweden/Continious-Improvement-Lead_R0146788", "error": "HTTP 429", "ts": "2026-12-07T16:58:35Z"}
+{"kind": "gave_up", "url": "https://saabgroup.wd116.myworkdayjobs.com/wday/cxs/saabgroup/Saab_careers/jobs", "error": "HTTP 429", "ts": "2026-12-07T16:59:05Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Starta-din-karrir-som-Produktionsmedarbetare---Power-Transformers-Training-Center_R0150103-1", "error": "HTTP 429", "ts": "2026-12-07T16:59:41Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Kvalitetsspecialist-inom-krnklippning-och-krnlggning-till-Power-Transformers_R0146059", "error": "HTTP 429", "ts": "2026-12-07T17:00:11Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Project-Manager_R0151102", "error": "HTTP 429", "ts": "2026-12-07T17:00:59Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Senior-Relay-Specialist_R0150162", "error": "HTTP 429", "ts": "2026-12-07T17:01:30Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Quality-Specialist_R0150691", "error": "HTTP 429", "ts": "2026-12-07T17:02:03Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Hardware-Development-Project-Lead_R0146924-1", "error": "HTTP 429", "ts": "2026-12-07T17:03:12Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/On-Site-Services-Intern_R0130542", "error": "HTTP 429", "ts": "2026-12-07T17:03:43Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/R-D-Senior-Engineer---Global-product-support---Filters_R0142233", "error": "HTTP 429", "ts": "2026-12-07T17:04:32Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Senior-Commissioning-Manager_R0146455", "error": "HTTP 429", "ts": "2026-12-07T17:05:02Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Quality-Engineer_R0135851", "error": "HTTP 429", "ts": "2026-12-07T17:05:49Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Ludvika-Dalarna-County-Sweden/Sales-Engineer-Tap-changers_R0122613", "error": "HTTP 429", "ts": "2026-12-07T17:06:20Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Technical-Solution-Owner---Digital-Twin_R0131038", "error": "HTTP 429", "ts": "2026-12-07T17:07:10Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Krakow-Lesser-Poland-Poland/GMS-Development-Lead---JIEMS-Program_R0117722", "error": "HTTP 429", "ts": "2026-12-07T17:07:55Z"}
+{"kind": "gave_up", "url": "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/job/Vaesteras-Vastmanland-County-Sweden/Sr-Simulation-Engineer_R0107018", "error": "HTTP 429", "ts": "2026-12-07T17:08:25Z"}

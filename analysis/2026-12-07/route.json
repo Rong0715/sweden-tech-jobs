@@ -1,0 +1,296 @@
+[
+ {
+  "step": 1,
+  "skill": "aitools",
+  "label": "AI coding tools",
+  "layer": 1,
+  "roi": 2.724,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 5
+ },
+ {
+  "step": 2,
+  "skill": "git",
+  "label": "Git",
+  "layer": 1,
+  "roi": 1.873,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 5
+ },
+ {
+  "step": 3,
+  "skill": "cicd",
+  "label": "CI/CD",
+  "layer": 2,
+  "roi": 1.368,
+  "needs": [
+   "git"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 15
+ },
+ {
+  "step": 4,
+  "skill": "linux",
+  "label": "Linux",
+  "layer": 1,
+  "roi": 1.286,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 20
+ },
+ {
+  "step": 5,
+  "skill": "agile",
+  "label": "Agile/Scrum",
+  "layer": 1,
+  "roi": 1.083,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 5
+ },
+ {
+  "step": 6,
+  "skill": "python",
+  "label": "Python",
+  "layer": 1,
+  "roi": 0.936,
+  "needs": [],
+  "site": "algo",
+  "level": 0.0,
+  "cost_h": 60
+ },
+ {
+  "step": 7,
+  "skill": "llm",
+  "label": "LLM/GenAI",
+  "layer": 2,
+  "roi": 1.12,
+  "needs": [
+   "python"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 30
+ },
+ {
+  "step": 8,
+  "skill": "agents",
+  "label": "AI agents/tool use",
+  "layer": 3,
+  "roi": 1.126,
+  "needs": [
+   "llm"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 20
+ },
+ {
+  "step": 9,
+  "skill": "docker",
+  "label": "Docker/containers",
+  "layer": 2,
+  "roi": 0.673,
+  "needs": [
+   "linux"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 15
+ },
+ {
+  "step": 10,
+  "skill": "observ",
+  "label": "Observability (Prometheus/Grafana/OTel)",
+  "layer": 2,
+  "roi": 0.654,
+  "needs": [
+   "linux"
+  ],
+  "site": "sd",
+  "level": 0.0,
+  "cost_h": 15
+ },
+ {
+  "step": 11,
+  "skill": "rest",
+  "label": "REST/HTTP APIs",
+  "layer": 1,
+  "roi": 0.586,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 15
+ },
+ {
+  "step": 12,
+  "skill": "security",
+  "label": "Security (IAM/OWASP/crypto)",
+  "layer": 1,
+  "roi": 0.45,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 40
+ },
+ {
+  "step": 13,
+  "skill": "ml",
+  "label": "Machine learning",
+  "layer": 2,
+  "roi": 0.437,
+  "needs": [
+   "python"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 80
+ },
+ {
+  "step": 14,
+  "skill": "sql",
+  "label": "SQL",
+  "layer": 1,
+  "roi": 0.428,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 40
+ },
+ {
+  "step": 15,
+  "skill": "dwh",
+  "label": "Data warehouse (BigQuery/Snowflake/Redshift)",
+  "layer": 2,
+  "roi": 0.364,
+  "needs": [
+   "sql"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 20
+ },
+ {
+  "step": 16,
+  "skill": "devops",
+  "label": "DevOps/SRE",
+  "layer": 3,
+  "roi": 0.358,
+  "needs": [
+   "linux",
+   "cicd"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 30
+ },
+ {
+  "step": 17,
+  "skill": "k8s",
+  "label": "Kubernetes",
+  "layer": 3,
+  "roi": 0.338,
+  "needs": [
+   "docker"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 50
+ },
+ {
+  "step": 18,
+  "skill": "tdd",
+  "label": "Testing/TDD",
+  "layer": 1,
+  "roi": 0.32,
+  "needs": [],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 15
+ },
+ {
+  "step": 19,
+  "skill": "airflow",
+  "label": "Airflow/dbt/orchestration",
+  "layer": 2,
+  "roi": 0.304,
+  "needs": [
+   "sql",
+   "python"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 20
+ },
+ {
+  "step": 20,
+  "skill": "rag",
+  "label": "RAG/vector search",
+  "layer": 3,
+  "roi": 0.302,
+  "needs": [
+   "llm"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 20
+ },
+ {
+  "step": 21,
+  "skill": "aws",
+  "label": "AWS",
+  "layer": 2,
+  "roi": 0.264,
+  "needs": [
+   "linux"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 60
+ },
+ {
+  "step": 22,
+  "skill": "terraform",
+  "label": "Terraform/IaC",
+  "layer": 3,
+  "roi": 0.593,
+  "needs": [
+   "aws"
+  ],
+  "site": "",
+  "level": 0.0,
+  "cost_h": 25
+ },
+ {
+  "step": 23,
+  "skill": "distributed",
+  "label": "Distributed systems",
+  "layer": 1,
+  "roi": 0.154,
+  "needs": [],
+  "site": "ds",
+  "level": 0.0,
+  "cost_h": 100
+ },
+ {
+  "step": 24,
+  "skill": "sysdesign",
+  "label": "System design/scalability",
+  "layer": 2,
+  "roi": 0.461,
+  "needs": [
+   "distributed"
+  ],
+  "site": "sd",
+  "level": 0.0,
+  "cost_h": 60
+ }
+]
