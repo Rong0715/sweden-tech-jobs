@@ -1,0 +1,28 @@
+{
+ "engineering_ads": 2364,
+ "all_listings": 7415,
+ "companies": 502,
+ "entry_ads": 183,
+ "by_seniority": {
+  "senior": 1113,
+  "mid": 1068,
+  "junior": 126,
+  "graduate": 36,
+  "thesis": 11,
+  "intern": 10
+ },
+ "by_tier": {
+  "other": 1148,
+  "consultancy": 552,
+  "mid": 246,
+  "top": 188,
+  "scaleup": 139,
+  "public": 91
+ },
+ "clusters": {
+  "modularity": 0.27956174950976154,
+  "edges": 703,
+  "nodes": 67
+ },
+ "platsbanken_share_ats": 0.11564625850340136
+}
