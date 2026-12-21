@@ -1,0 +1,69 @@
+cluster,skill,label,prevalence,stability,ads_with_2plus,top_families,entry_share
+0,cicd,CI/CD,0.32337069323370693,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,security,Security (IAM/OWASP/crypto),0.26899128268991285,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,git,Git,0.22415940224159403,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,k8s,Kubernetes,0.1917808219178082,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,linux,Linux,0.17725197177251972,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,aws,AWS,0.16811955168119552,0.39,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,devops,DevOps/SRE,0.1643835616438356,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,docker,Docker/containers,0.13034454130344542,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,terraform,Terraform/IaC,0.13034454130344542,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,observ,Observability (Prometheus/Grafana/OTel),0.1133250311332503,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,bash,Shell/Bash/PowerShell,0.09007887090078871,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,networking,Networking (TCP/IP),0.0784557907845579,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,ansible,Ansible/config mgmt,0.048152760481527605,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,postgres,PostgreSQL,0.04192611041926111,0.69,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,go,Go,0.039435450394354504,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,mq,Message queues (RabbitMQ/PubSub/SQS),0.030718140307181403,0.48,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,rust,Rust,0.021585720215857203,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,elastic,Elasticsearch/OpenSearch,0.0161892901618929,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,mysql,MySQL/MariaDB,0.014528850145288501,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,mongodb,MongoDB,0.013283520132835201,0.48,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,cassandra,Cassandra/Bigtable/Dynamo,0.010792860107928601,0.61,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,redis,Redis,0.010792860107928601,0.87,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+0,django,Django/FastAPI/Flask,0.0103777501037775,0.58,1179,"{""platform"": 0.29, ""software"": 0.25, ""ml_ai"": 0.12}",0.06446140797285835
+1,python,Python,0.3266915732669157,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,azure,Azure,0.23827314238273142,0.68,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,sysdesign,System design/scalability,0.20423412204234123,0.72,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,sql,SQL,0.15566625155666253,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,agents,AI agents/tool use,0.12494811124948112,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,llm,LLM/GenAI,0.1232876712328767,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,ml,Machine learning,0.11664591116645912,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,gcp,GCP,0.11000415110004151,0.68,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,stats,Statistics/analytics,0.06641760066417601,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,spark,Spark,0.048567870485678705,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,dwh,Data warehouse (BigQuery/Snowflake/Redshift),0.04649232046492321,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,rag,RAG/vector search,0.0410958904109589,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,kafka,Kafka,0.0323785803237858,0.76,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,airflow,Airflow/dbt/orchestration,0.0319634703196347,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,mlops,MLOps/model serving,0.030303030303030304,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,dl,Deep learning (PyTorch/TF),0.022000830220008302,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,gpu,GPU/CUDA/HPC,0.0203403902034039,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,cv,Computer vision,0.0157741801577418,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,scala,Scala,0.007471980074719801,0.76,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,r_lang,R,0.006641760066417601,0.79,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+1,nlp,NLP,0.005811540058115401,0.83,1003,"{""ml_ai"": 0.28, ""software"": 0.26, ""platform"": 0.19}",0.07178464606181456
+2,agile,Agile/Scrum,0.2083852220838522,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,rest,REST/HTTP APIs,0.1519302615193026,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,aitools,AI coding tools,0.14238273142382732,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,csharp,C#/.NET,0.1403071814030718,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,java,Java,0.12287256122872561,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,tdd,Testing/TDD,0.10543794105437941,0.94,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,typescript,TypeScript,0.10253217102532171,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,javascript,JavaScript,0.09838107098381071,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,react,React,0.09838107098381071,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,microservices,Microservices,0.043171440431714406,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,distributed,Distributed systems,0.039020340390203405,0.8,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,angular,Angular,0.0365296803652968,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,spring,Spring/Spring Boot,0.0319634703196347,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,swift,Swift/iOS,0.021585720215857203,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,kotlin,Kotlin,0.021170610211706103,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,vue,Vue,0.0203403902034039,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,oop,OOP/design patterns,0.0157741801577418,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+2,graphql,GraphQL,0.0103777501037775,0.99,768,"{""software"": 0.39, ""platform"": 0.13, ""ml_ai"": 0.11}",0.09375
+3,embedded,Embedded/firmware,0.1432129514321295,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
+3,cpp,C++,0.1386467413864674,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
+3,c,C,0.0942299709422997,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
+3,matlab,MATLAB,0.027812370278123704,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
+3,os,OS/kernel/low-level,0.021585720215857203,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
+3,5g,Telecom (5G/RAN),0.0157741801577418,1.0,299,"{""embedded"": 0.44, ""software"": 0.36, ""security"": 0.06}",0.11036789297658862
